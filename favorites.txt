@@ -2,3 +2,8 @@ Favorite Foods:
 Pizza
 Burger
 Pasta
+
+Favorite Movies:
+Inception
+Interstellar
+Avengers
